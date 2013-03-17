@@ -1,4 +1,4 @@
-![Jolokia - JMX on Capsaicin][1]
+[[/img/jolokia.png]]
 
 # Jolokia Wiki
 

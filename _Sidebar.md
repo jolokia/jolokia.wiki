@@ -1,5 +1,5 @@
-### Brainstorming
+**Brainstorming**
 
 * [[Notifications|ideas/notifications.md]]
 
-### HOWTO
+**HOWTO**

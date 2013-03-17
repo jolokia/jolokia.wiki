@@ -1,5 +1,5 @@
 **Brainstorming**
 
-* [[Notifications|/Ideas/Notifications]]
+* [[Notifications]]
 
 **HOWTO**

@@ -98,9 +98,9 @@ public interface NotificationHandlerMBean {
     public void rmListener(String client, String handle);
 
     /**
-     * Updated freshness of this client. Since we use a stateless model, the server 
+     * Update freshness of this client. Since we use a stateless model, the server 
      * needs to know somehow, when a client fades away without unregistering all its 
-     * listeners. The idea is, that a client have to send a ping within certain 
+     * listeners. The idea is, that a client has to send a ping within certain 
      * intervals and if this ping is missing, the client is considered as stale and 
      * all its listeners get removed automatically then.
      *

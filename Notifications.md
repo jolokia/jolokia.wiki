@@ -46,7 +46,7 @@ out
 
 ## API
 
-I see possible options for how Jolokia can support notifications on the API level:
+I see two possible options for how Jolokia can support notifications on the API level:
 
 ### Protocol Extension
 

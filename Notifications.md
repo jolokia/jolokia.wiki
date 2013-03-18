@@ -128,7 +128,7 @@ public interface NotificationHandlerMBean {
 * **Cons**
   - Requests (especially GET requests) might look ugly, because of the JSON parameters. 
 
-# Comments
+## Comments
 
 *Feel free to add your comments here, maybe with a backlink to yourself*
 

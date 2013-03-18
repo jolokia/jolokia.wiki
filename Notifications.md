@@ -61,6 +61,8 @@ This could be slimmed down to add only a single new type `notif` with *subcomman
 * **Pros**
   - Tighter backed into the agent.
   - Protocol might look simpler.
+  - Direct access to the set of available MBeanServer.
+  - Integration in the current commad-handler abstraction. 
 
 * **Cons**
   - Extension of the protocol required.
@@ -127,6 +129,9 @@ public interface NotificationHandlerMBean {
   
 * **Cons**
   - Requests (especially GET requests) might look ugly, because of the JSON parameters. 
+  - No direct access to the set of available MBeanServers
+  - Singleton which might have problems with multiple deployed agents (which can happen, 
+    if Jolokia is included in various places).
 
 ## Comments
 

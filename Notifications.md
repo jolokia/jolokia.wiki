@@ -75,18 +75,20 @@ public interface NotificationHandlerMBean {
 
     /**
      * Add a new notification listener for a given client and MBean
-     * @param client client id identifying the current client. This id must be generated on 
-     *               the client side, butshould be hidden away by a client library. Needed 
-     *               for associating all listeners with a certain client. 
+     * @param client client id identifying the current client. This id must be 
+     *               generated on the client side, butshould be hidden away by 
+     *               a client library. Needed for associating all listeners 
+     *               with a certain client. 
      *               Maybe security should be added here too ?
      * @param mbean the MBean on which to register the listener
-     * @param type specifying the notification backend/model. Something like "pull", "sockjs", 
-     *             "ws" or "push"
-     * @param config configuration specific for the backend but also including common options 
-     *               like filters or handback objects.
+     * @param type specifying the notification backend/model. Something like 
+                     "pull", "sockjs", "ws" or "push"
+     * @param config configuration specific for the backend but also including 
+     *               common options like filters or handback objects.
      * @return a unique handler id used for removing the listener later on
      */
-    public String addListener(String client, ObjectName mbean, String type, JSONObject config);
+    public String addListener(String client, ObjectName mbean, 
+                              String type, JSONObject config);
 
     /**
      * Remove a notification listener
@@ -107,7 +109,8 @@ public interface NotificationHandlerMBean {
     public void ping(String client);
 
     /**
-     * List all listener registered by a client along with its configuration parameters
+     * List all listener registered by a client along with its configuration 
+     * parameters
      *
      * @param client client id (see above)
      * @return a JSON object describing all listeners. Keys are probably the handles 

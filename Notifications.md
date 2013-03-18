@@ -70,7 +70,7 @@ This could be slimmed down to add only a single new type `notif` with *subcomman
 
 Notification handling could also be done only via a dedicated MBean without any extenion of the Jolokia protocol. An interface of this MBean could look like:
 
-```` java
+```java
 public interface NotificationHandlerMBean {
 
     /**
@@ -116,7 +116,7 @@ public interface NotificationHandlerMBean {
      */
     public JSONObject list(String client);
 }
-````
+```
 
 * **Pros**
   - Loose coupling, can be switched off by simply not installing this MBeans

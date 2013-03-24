@@ -4,6 +4,6 @@
 
 **HOWTO**
 
-** Documentation Incubation **
+**Documentation Incubation**
 
 * [[Jolokia Notification Support]]

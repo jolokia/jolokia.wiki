@@ -13,20 +13,20 @@ For supporting the management of notifications, the [Jolokia Protocol](http://ww
 
 * Request
 
-```` json
+```json
 {
    "command": "register",
    "type": "notification"
 }
-````
+```
 
-````
+```
 http://localhost:8080/jolokia/notification/register
-````
+```
 
 * Response
 
-```` json
+```json
 {
     "timestamp": 1364115795,
     "status": 200,
@@ -44,27 +44,27 @@ http://localhost:8080/jolokia/notification/register
         }
     }
 }
-````
+```
 
 ## `unregister`
 
 * Request
 
-```` json
+```json
 {
    "client": "3dd164bf-22c6-4f60-b02d-564804f83c07",
    "command": "unregister",
    "type": "notification"
 }
-````
+```
 
-````
+```
 http://localhost:8080/jolokia/notification/unregister/3dd164bf-22c6-4f60-b02d-564804f83c07
-````
+```
 
 * Response
 
-```` json
+```json
 {
     "timestamp": 1364115984,
     "status": 200,
@@ -75,13 +75,13 @@ http://localhost:8080/jolokia/notification/unregister/3dd164bf-22c6-4f60-b02d-56
     },
     "value": null
 }
-````
+```
 
 ## `add`
 
 * Request
 
-````
+```json
 {
    "type": "notification",
    "command": "add",
@@ -95,14 +95,15 @@ http://localhost:8080/jolokia/notification/unregister/3dd164bf-22c6-4f60-b02d-56
         "myConfig": "extra config information"
    },
    "handback": "handback"
-}````
+}
+```
 
-````
+```
 http://localhost:8080/jolokia/notification/add/f529fd55-7f4c-4e4d-92a0-275eae36a2c1/pull/java.lang:type=Memory/java.management.memory.threshold.exceeded/{"myConfig": "extra config information"}/handback
-````
+```
 * Response
 
-```` json
+```json
 {
     "timestamp": 1364117226,
     "status": 200,
@@ -122,28 +123,28 @@ http://localhost:8080/jolokia/notification/add/f529fd55-7f4c-4e4d-92a0-275eae36a
     },
     "value": "2"
 }
-````
+```
 
 ## `remove`
 
 * Request
 
-````json
+```json
 {
     "type": "notification",
     "command": "remove",
     "client": "f529fd55-7f4c-4e4d-92a0-275eae36a2c1",
     "handle": "2"
 }
-````
+```
 
-````
+```
 http://localhost:8080/jolokia/notification/remove/f529fd55-7f4c-4e4d-92a0-275eae36a2c1/2
-````
+```
 
 * Response
 
-````json
+```json
 {
     "timestamp": 1364117636,
     "status": 200,
@@ -155,28 +156,27 @@ http://localhost:8080/jolokia/notification/remove/f529fd55-7f4c-4e4d-92a0-275eae
     },
     "value": null
 }
-````
+```
 
 ## `ping`
 
 * Request
 
-````json
+```json
 {
     "type": "notification",
     "command": "ping",
     "client": "f529fd55-7f4c-4e4d-92a0-275eae36a2c1"
 }
-````
+```
 
-
-````
+```
 http://localhost:8080/jolokia/notification/ping/f529fd55-7f4c-4e4d-92a0-275eae36a2c1
-````
+```
 
 * Response
 
-````json
+```json
 {
     "timestamp": 1364117795,
     "status": 200,
@@ -187,27 +187,27 @@ http://localhost:8080/jolokia/notification/ping/f529fd55-7f4c-4e4d-92a0-275eae36
     },
     "value": null
 }
-````
+```
 
 ## `list`
 
 * Request
 
-````json
+```json
 {
     "type": "notification",
     "command": "list",
     "client": "f529fd55-7f4c-4e4d-92a0-275eae36a2c1"
 }
-````
+```
 
-````
+```
 http://localhost:8080/jolokia/notification/list/f529fd55-7f4c-4e4d-92a0-275eae36a2c1
-````
+```
 
 * Response
 
-```` json
+```json
 {
     "timestamp": 1364117962,
     "status": 200,
@@ -225,5 +225,5 @@ http://localhost:8080/jolokia/notification/list/f529fd55-7f4c-4e4d-92a0-275eae36
         }
     }
 }
-````
+```
 

@@ -1,6 +1,7 @@
 **Brainstorming**
 
 * [[Notifications]]
+* [[Jolokia Services]]
 
 **HOWTO**
 

@@ -2,6 +2,7 @@
 
 * [[Notifications]]
 * [[Jolokia Services]]
+* [[Requesthandler]]
 
 **HOWTO**
 

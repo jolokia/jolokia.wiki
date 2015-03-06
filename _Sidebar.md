@@ -1,3 +1,5 @@
+* [[Changes from Jolokia 1.x]]
+
 **Brainstorming**
 
 * [[Notifications]]

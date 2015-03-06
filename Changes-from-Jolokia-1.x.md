@@ -1,4 +1,4 @@
-# Changes to Version 1
+## Changes vs. 1.x
 
 * The `MBeanPlugin` introduced in Jolokia 1.2.3 is not supported because thanks to component based architecture it is easy to realize the same with Jolokia 2.0 means
 * The Mule Agent is not included anymore. Instead an extra project will be created specifically for the Mule agent. The reason is that personally I don't use Mule at all and it is hence quite hard for me to support that. I hope that someone from the Mule community will kick in to take of this particular agent (which is really small). Mule can still be instrumented with the supported agents, i.e. the JVM agent can be used directly (as for any other Java process)

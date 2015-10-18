@@ -6,7 +6,7 @@ For supporting the management of notifications, the [Jolokia Protocol](http://ww
 * With this client id he can **subscribe** (`add`) for notifications and gets back a notification *handle*. When subscribing, the MBean delivering the notifications and the name of the notification backend must be given, too. 
 * For **unsubscribing** (`remove`) a client needs to provide the client id and the handle.
 * **Unregistering** (`unregister`) relesase all resources in the Jolokia agent associated with this client.
-* The current registered notifications can be **listed** (`list`).
+* The current registered subscriptions can be **listed** (`list`).
 * From time to time a client needs to **ping** (`ping`) the Jolokia agent in order to avoid being cleaned up automatically. The notification backends can "refresh" the last access time when a notification has been delivered successfully.
 
 ## `register`
